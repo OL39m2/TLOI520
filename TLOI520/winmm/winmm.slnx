@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="winmm/winmm.vcxproj" Id="a3d2496a-628c-4416-84a7-6ff79df8edb6" />
+</Solution>
