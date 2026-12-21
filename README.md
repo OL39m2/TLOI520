@@ -2,6 +2,9 @@
 
 A Windows x64 `winmm.dll` proxy and Direct3D 12 compatibility layer for *The Last of Us Part II Remastered*. It allows the game to boot and run on end-of-life Intel Gen9 integrated GPUs (tested on Intel HD Graphics 520, driver `31.0.101.2115`) without modifying any game binaries or data files on disk.
 
+**Demo video:**
+[![TLOI520 Demo](https://img.youtube.com/vi/S1rG_Z7z6Bg/maxresdefault.jpg)](https://www.youtube.com/watch?v=S1rG_Z7z6Bg)
+
 ## Target Game
 This project targets the PC version of *The Last of Us Part II Remastered* (Nixxes Software / Naughty Dog), tested on build `v1.0.10402.1014`. On Skylake-era Intel Windows drivers (`31.0.101.21xx`, end-of-life December 2022), the unmodified game fails to start or crashes during loading because the driver caps at Shader Model 6.5, rejects typed format casting, and hits driver faults under multithreaded D3D12 calls.
 
